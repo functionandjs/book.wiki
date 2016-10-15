@@ -1,6 +1,6 @@
 ## 목차
 
-1. 함수형 자바스크립트 소개
+1. [함수형 자바스크립트 소개](https://github.com/Cojamm/functional-javascript/wiki/1%EC%9E%A5-%ED%95%A8%EC%88%98%ED%98%95-%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%86%8C%EA%B0%9C)
   1. 함수형 자바스크립트의 실용성
   2. 함수형 자바스크립트를 위한 기초 개념
 2. 함수형 자바스크립트 기초 다지기
